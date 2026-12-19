@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إدارة أم عمر</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><div><h1>إدارة أم عمر</h1><p>لوحة التحكم</p></div><a class="admin-link" href="index.html">صفحة الزبائن</a></header>
+<main class="wrap">
+<section id="loginPanel" class="panel"><h2>تسجيل الدخول</h2><p class="hint">الدخول بحساب الإدارة الذي تنشئه في Supabase Authentication.</p><label>البريد الإلكتروني<input id="email" type="email" placeholder="admin@example.com"></label><label>كلمة المرور<input id="password" type="password"></label><button id="login" class="primary">دخول</button><p id="loginMsg" class="notice"></p></section>
+<section id="dashboard" hidden>
+<div class="panel"><div class="section-head"><h2>الأصناف</h2><button id="logout" class="secondary">تسجيل الخروج</button></div><div class="grid"><label>اسم الصنف<input id="pName"></label><label>السعر بالجنيه<input id="pPrice" type="number" min="0"></label><label class="wide">وصف (اختياري)<input id="pDesc"></label></div><button id="addProduct" class="primary">إضافة صنف</button><div id="productsAdmin"></div></div>
+<div class="panel"><h2>مناطق التوصيل</h2><div class="grid"><label>اسم المنطقة<input id="aName"></label><label>رسوم التوصيل بالجنيه<input id="aFee" type="number" min="0"></label></div><button id="addArea" class="primary">إضافة منطقة</button><div id="areasAdmin"></div></div>
+<div class="panel"><h2>إعدادات المطعم</h2><label>رقم واتساب استقبال الطلبات<input id="waNumber" inputmode="tel"></label><button id="saveSettings" class="primary">حفظ الإعدادات</button><p class="hint">اكتب الرقم بكود الدولة، مثال مصر: 2010xxxxxxxx</p></div>
+<div class="panel"><h2>آخر الطلبات</h2><div id="ordersAdmin"></div></div>
+</section></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="admin.js"></script></body></html>

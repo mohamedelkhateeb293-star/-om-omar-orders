@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أم عمر | الأكل البيتي</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div><h1>أم عمر</h1><p>أكل بيتي بطعم البيت</p></div><a class="admin-link" href="admin.html">الإدارة</a></header>
+<main class="wrap">
+  <section class="intro"><h2>منيو أم عمر</h2><p>اختار أكلك، وحدد طريقة الاستلام، وراجع طلبك قبل الإرسال.</p></section>
+  <div id="status" class="notice">جاري تحميل المنيو...</div>
+  <section id="menu" class="menu"></section>
+  <section class="panel">
+    <h2>بيانات الطلب</h2>
+    <div class="grid">
+      <label>الاسم<input id="customerName" required placeholder="اسمك"></label>
+      <label>رقم الموبايل<input id="phone" inputmode="tel" required placeholder="01xxxxxxxxx"></label>
+      <label>رقم بديل (اختياري)<input id="phone2" inputmode="tel" placeholder="رقم آخر"></label>
+      <label>طريقة الاستلام<select id="fulfillment"><option value="delivery">دليفري</option><option value="pickup">استلام من المكان</option></select></label>
+      <label id="areaWrap">المنطقة<select id="area"><option value="">اختار المنطقة</option></select></label>
+      <label id="addressWrap" class="wide">العنوان بالتفصيل<textarea id="address" rows="2" placeholder="الشارع ورقم العقار والدور وعلامة مميزة"></textarea></label>
+      <label class="wide">ملاحظات (اختياري)<textarea id="notes" rows="2" placeholder="أي تفاصيل إضافية للطلب"></textarea></label>
+    </div>
+    <div class="summary"><div><span>قيمة الأصناف</span><b id="subtotal">0 ج.م</b></div><div><span>التوصيل</span><b id="deliveryFee">0 ج.م</b></div><div class="total"><span>الإجمالي</span><b id="total">0 ج.م</b></div></div>
+    <button id="sendOrder" class="primary">تأكيد الطلب وإرساله على واتساب</button>
+    <p class="hint">سيتم تسجيل الطلب ثم فتح واتساب برسالة جاهزة. اضغط إرسال داخل واتساب لإتمام الطلب.</p>
+  </section>
+</main>
+<footer>© أم عمر للأكل البيتي</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
